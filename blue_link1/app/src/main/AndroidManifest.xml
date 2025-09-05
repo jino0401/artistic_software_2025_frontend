@@ -1,0 +1,35 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.artisticsoftware">
+
+    <application
+        android:allowBackup="true"
+        android:label="Artistic Software"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Blue_link1">
+
+        <!-- 앱이 처음 시작할 때 열리는 화면 -->
+        <activity android:name=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- 로그인 화면 -->
+        <activity android:name=".LoginActivity" />
+
+        <!-- 회원가입 화면 -->
+        <activity android:name=".RegisterActivity" />
+
+        <activity android:name=".HomeActivity" />
+
+        <activity android:name=".AttendanceActivity" />
+        <activity android:name=".ProfileActivity" />
+        <activity android:name=".SettingsActivity" />
+
+    </application>
+    <uses-permission android:name="android.permission.INTERNET" />
+
+</manifest>
