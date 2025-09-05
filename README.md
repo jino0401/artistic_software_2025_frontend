@@ -1,0 +1,1 @@
+# artistic_software_2025_frontend
